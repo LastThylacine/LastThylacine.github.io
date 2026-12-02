@@ -5197,3 +5197,28 @@ rubiconproject.com, 27714, RESELLER, 0bfd66d529a55807
 orbrx.ai, 8000869124, RESELLER
 
 google.com, pub-8173144538324671, DIRECT, f08c47fec0942fa0
+
+#AppLovin MAX
+mintegral.com, 74333, DIRECT, 0aeed750c80d6423
+vungle.com, 6a8844ff2ef487e4384e24ed, DIRECT, c107d686becd2d77
+google.com, pub-2678121188897152, DIRECT, f08c47fec0942fa0
+unity.com, 140472840, DIRECT, 96cabb5fbdde37a7
+bidmachine.io, 1806, DIRECT
+applovin.com, 7cd267d76ef5c71e43a911b374c14774, DIRECT
+pangleglobal.com, 5043008, DIRECT
+media.net, 8CUUQ286L, RESELLER, 818f58666cabc936
+zmaticoo.com, 5135375, RESELLER
+pubnative.net, 1017356, RESELLER, d641df8625486a7b
+openx.com, 562423374, RESELLER, 6a698e2ec38604c6
+yango-ads.com, 329311853, DIRECT
+rubiconproject.com, 28169, RESELLER, 0bfd66d529a55807
+video.unrulymedia.com, 894246135, RESELLER, 98c21ef9a666c68b
+video.unrulymedia.com, 158727213, RESELLER, 98c21ef9a666c68b
+admanmedia.com, 2411, RESELLER
+video.unrulymedia.com, 3890682751, RESELLER, 98c21ef9a666c68b
+yandex.com, 329311853, DIRECT
+video.unrulymedia.com, 630415254, RESELLER, 98c21ef9a666c68b
+spinx.biz, 1373698900, RESELLER
+video.unrulymedia.com, 201313863, RESELLER, 98c21ef9a666c68b
+pubnative.net, 1017792, RESELLER, d641df8625486a7b
+smaato.com, 1100059831, RESELLER, 07bcf65f187117b4
