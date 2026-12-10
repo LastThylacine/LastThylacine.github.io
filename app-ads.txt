@@ -8382,10 +8382,10 @@ zetaglobal.net, 946, RESELLER
 zetaglobal.net, 964, RESELLER
 zonixads.com, 7ad2a7f1f45aefa5, RESELLER
 
-# Last Thylacine: own AdMob
+# Last Thylacine: own AdMob (keep)
 google.com, pub-8173144538324671, DIRECT, f08c47fec0942fa0
 
-# Appodeal: Powder Box 3D up to 1.4.0 (code 16); remove once those versions are gone
+# Appodeal: Last Thylacine games (keep)
 appodeal.com, 150664, DIRECT
 bidmachine.io,1,DIRECT
 bidmachine.io,466,DIRECT
