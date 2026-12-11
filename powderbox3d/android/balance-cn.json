@@ -41,6 +41,7 @@
         { "Id": "Starter", "Videos": 999 }
     ],
     "Off": ["menu_to_game", "exit_to_menu", "world_reset", "load_in_game"],
+    "BannerShare": 0,
     "CheckOrigin": true,
     "CheckContainer": true,
     "StrictRewards": true,
