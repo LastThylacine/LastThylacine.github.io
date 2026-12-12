@@ -28,7 +28,7 @@
         { "Id": "Dam", "Videos": 1 }
     ],
     "Off": [],
-    "BannerAfterMinutes": 0,
+    "BannerAfterMinutes": 10,
     "CheckOrigin": true,
     "UpdateWaitDays": 1,
     "UpdateLaterDays": 2,
