@@ -8884,3 +8884,5 @@ taurusx.com, 80612, RESELLER
 azberry.com, 121011, RESELLER
 spinx.biz, 1373698890, RESELLER
 orbrx.ai, 8000869124, RESELLER
+liftoff.ai,6a8844ff2ef487e4384e24ed,DIRECT,c107d686becd2d77
+kargo.com,9186,RESELLER,98ccdd9948ed08da
