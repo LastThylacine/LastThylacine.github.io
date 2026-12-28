@@ -32,7 +32,7 @@
     "BannerAfterMinutes": 10,
     "BreakShare": 50,
     "BreakMinutes": 5,
-    "BreakAfterMinutes": 10,
+    "BreakAfterMinutes": 0,
     "CheckOrigin": true,
     "UpdateWaitDays": 1,
     "UpdateLaterDays": 2,
