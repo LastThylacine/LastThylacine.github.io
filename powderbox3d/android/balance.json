@@ -31,7 +31,7 @@
     "BannerShare": 100,
     "BannerAfterMinutes": 10,
     "BreakShare": 50,
-    "BreakMinutes": 5,
+    "BreakMinutes": 10,
     "BreakAfterMinutes": 0,
     "CheckOrigin": true,
     "UpdateWaitDays": 1,
